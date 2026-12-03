@@ -1,0 +1,405 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.page {
+  width: min(1080px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 64px 0 28px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 16px;
+  background: #4338ca;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  box-shadow: 0 10px 24px #4338ca2b;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: #6965a8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 4px;
+  font-size: clamp(26px, 4vw, 34px);
+  letter-spacing: -0.04em;
+}
+
+.subtitle,
+.section-heading p {
+  margin-bottom: 0;
+  color: #7a8294;
+  font-size: 14px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.85fr) minmax(380px, 1.15fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.card {
+  padding: 28px;
+  border: 1px solid #e8ebf2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 35px #24304a08;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.step-number {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 12px;
+  background: #efefff;
+  color: #5146ca;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  margin: 0 0 3px;
+  font-size: 18px;
+  letter-spacing: -0.025em;
+}
+
+.section-heading p {
+  font-size: 12px;
+}
+
+.student-form label {
+  display: block;
+  margin: 17px 0 7px;
+  color: #353d50;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.student-form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid #e3e6ee;
+  border-radius: 9px;
+  outline: none;
+  background: #fcfcfe;
+  color: #20283a;
+  font-size: 13px;
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.student-form input[type="file"] {
+  height: auto;
+  padding: 10px;
+}
+
+.student-form input::placeholder {
+  color: #a4a9b5;
+}
+
+.student-form input:focus {
+  border-color: #766de0;
+  box-shadow: 0 0 0 3px #766de01c;
+}
+
+.optional-label {
+  margin-left: 4px;
+  color: #9298a5;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.form-image-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: #737b8b;
+  font-size: 11px;
+}
+
+.form-image-preview img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.primary-button,
+.secondary-button {
+  display: flex;
+  width: 100%;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 24px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 150ms, transform 150ms;
+}
+
+.primary-button {
+  background: #4338ca;
+  color: #fff;
+}
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #352bb4;
+}
+
+.secondary-button {
+  margin-top: 9px;
+  border: 1px solid #e3e6ee;
+  background: #fff;
+  color: #596174;
+}
+
+.secondary-button:hover:not(:disabled) {
+  background: #f7f7fb;
+}
+
+.students-heading {
+  margin-bottom: 14px;
+}
+
+.student-count {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  margin-left: auto;
+  border-radius: 50%;
+  background: #f2f3f8;
+  color: #596174;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.empty-state {
+  display: grid;
+  min-height: 170px;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  border: 1px dashed #e2e5ed;
+  border-radius: 12px;
+  color: #8b92a1;
+  font-size: 13px;
+  text-align: center;
+}
+
+.student-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eff0f4;
+}
+
+.student-item:last-child {
+  border-bottom: 0;
+}
+
+.avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 13px;
+  background: #e9f4f1;
+  color: #2a806a;
+  font-weight: 800;
+}
+
+.student-photo {
+  object-fit: cover;
+}
+
+.student-details {
+  min-width: 0;
+  flex: 1;
+}
+
+.student-details h3 {
+  overflow: hidden;
+  margin: 0 0 3px;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.student-details p {
+  overflow: hidden;
+  margin: 0 0 4px;
+  color: #7f8796;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.student-details span {
+  color: #9298a5;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+
+.student-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.edit-button {
+  background: #f0efff;
+  color: #5146ca;
+}
+
+.edit-button:hover:not(:disabled) {
+  background: #e5e3ff;
+}
+
+.delete-button {
+  background: #fff1f0;
+  color: #c64b46;
+}
+
+.delete-button:hover:not(:disabled) {
+  background: #ffe2e0;
+}
+
+.message {
+  padding: 12px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.error-message {
+  margin: -16px 0 20px;
+  border: 1px solid #f4cbc8;
+  background: #fff1f0;
+  color: #a93c36;
+}
+
+footer {
+  padding-top: 30px;
+  color: #9aa0ad;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding-top: 35px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  .page {
+    width: min(100% - 24px, 500px);
+  }
+
+  .card {
+    padding: 22px 18px;
+  }
+
+  .student-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .student-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
